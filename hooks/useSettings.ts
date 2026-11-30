@@ -5,7 +5,7 @@ import { useRef, useState, useEffect } from "react";
 
 export default function useSettings() {
   const HEADER_SIZE = 92;
-  const md = useRef<any>();
+  const md = useRef<any>(undefined);
   const [isMobile, setIsMobile] = useState(false);
   const [isTablet, setIsTablet] = useState(false);
   const [isLoaded, setIsLoaded] = useState(false);
